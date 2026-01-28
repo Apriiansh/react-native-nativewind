@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Teknologi AI Berkembang Pesat di Indonesia",
+    "description": "Perkembangan kecerdasan buatan di Indonesia menunjukkan peningkatan signifikan dengan adanya investasi dari perusahaan teknologi global.",
+    "image": "https://picsum.photos/400/200?random=1",
+    "date": "2026-01-28",
+    "author": "John Doe",
+    "tipe": "Teknologi",
+    "jumlahView": 2450
+  },
+  {
+    "id": 2,
+    "title": "Ekonomi Digital Mendorong Pertumbuhan Startup",
+    "description": "Startup digital di Asia Tenggara mengalami pertumbuhan pesat berkat dukungan pemerintah dan investor internasional.",
+    "image": "https://picsum.photos/400/200?random=2",
+    "date": "2026-01-27",
+    "author": "Jane Smith",
+    "tipe": "Ekonomi",
+    "jumlahView": 3200
+  },
+  {
+    "id": 3,
+    "title": "Inovasi Transportasi Hijau di Jakarta",
+    "description": "Pemerintah Jakarta meluncurkan program transportasi ramah lingkungan untuk mengurangi emisi karbon di ibu kota.",
+    "image": "https://picsum.photos/400/200?random=3",
+    "date": "2026-01-26",
+    "author": "Ahmad Rahman",
+    "tipe": "Lingkungan",
+    "jumlahView": 1800
+  },
+  {
+    "id": 4,
+    "title": "Pendidikan Online Meningkat Selama Pandemi",
+    "description": "Platform pendidikan daring mengalami lonjakan pengguna seiring dengan kebijakan work from home dan pembelajaran jarak jauh.",
+    "image": "https://picsum.photos/400/200?random=4",
+    "date": "2026-01-25",
+    "author": "Siti Nurhaliza",
+    "tipe": "Pendidikan",
+    "jumlahView": 4100
+  },
+  {
+    "id": 5,
+    "title": "Olahraga Elektronik Masuk Kurikulum Sekolah",
+    "description": "Kementerian Pendidikan mulai mengintegrasikan esports ke dalam kurikulum sekolah untuk mengembangkan keterampilan digital siswa.",
+    "image": "https://picsum.photos/400/200?random=5",
+    "date": "2026-01-24",
+    "author": "Budi Santoso",
+    "tipe": "Pendidikan",
+    "jumlahView": 2750
+  },
+  {
+    "id": 6,
+    "title": "Kesehatan Mental Jadi Prioritas Pasca Pandemi",
+    "description": "Ahli kesehatan menekankan pentingnya perawatan kesehatan mental setelah masa sulit selama pandemi COVID-19.",
+    "image": "https://picsum.photos/400/200?random=6",
+    "date": "2026-01-23",
+    "author": "Dr. Maya Sari",
+    "tipe": "Kesehatan",
+    "jumlahView": 3600
+  },
+  {
+    "id": 7,
+    "title": "Energi Terbarukan Capai Target Nasional",
+    "description": "Indonesia berhasil mencapai target penggunaan energi terbarukan lebih awal dari jadwal yang ditetapkan pemerintah.",
+    "image": "https://picsum.photos/400/200?random=7",
+    "date": "2026-01-22",
+    "author": "Rizki Pratama",
+    "tipe": "Lingkungan",
+    "jumlahView": 2900
+  },
+  {
+    "id": 8,
+    "title": "Festival Budaya Digital Pertama di Bali",
+    "description": "Bali menjadi tuan rumah festival budaya pertama yang sepenuhnya digital, menampilkan seni dan tradisi dari seluruh Indonesia.",
+    "image": "https://picsum.photos/400/200?random=8",
+    "date": "2026-01-21",
+    "author": "Nina Kartika",
+    "tipe": "Budaya",
+    "jumlahView": 1950
+  }
+]
